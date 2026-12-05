@@ -20,7 +20,7 @@ Colección modular de calculadoras matemáticas y herramientas de manipulación 
 | Contador de caracteres | `nCaracteres.html` |
 | Herramienta de palabras | `palabra.html` |
 | Numero par o impar | `number.html` |
-| _Cambia la letra A por la E_ | `a X e.html` |
+| Cambia la letra A por la E | `a X e.html` |
 
 <!-- Los nombres de las herramientas se dedujeron de los archivos; corrígelos y completa las dos últimas filas -->
 
